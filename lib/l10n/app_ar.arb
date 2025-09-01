@@ -1,0 +1,19 @@
+{
+  "home": "الرئيسية",
+  "general": "عام",
+  "business": "أعمال",
+  "entertainment": "ترفيه",
+  "health": "صحة",
+  "science": "علوم",
+  "sport": "رياضة",
+  "technology": "تكنولوجيا",
+  "view": "عرض الكل",
+  "news_app": "تطبيق الأخبار",
+  "go_home": "اذهب إلى الرئيسية",
+  "theme": "ثيم",
+  "language": "لغة",
+  "greet": "صباح الخير\n إليك بعض الأخبار",
+  "fullArtical": "الأطلاع على المقال كامل",
+  "search": "بحث"
+
+}

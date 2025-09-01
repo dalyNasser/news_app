@@ -1,0 +1,19 @@
+{
+  "home": "Home",
+  "general": "General",
+  "business": "Business",
+  "entertainment": "Entertainment",
+  "health": "Health",
+  "science": "Science",
+  "sport": "Sport",
+  "technology": "Technology",
+  "view": "View All",
+  "news_app": "News App",
+  "go_home": "Go To Home",
+  "theme": "Theme",
+  "language": "Language",
+  "greet": "Good Morning\n Here is Some News For You",
+  "fullArtical": "View Full Articel",
+  "search": "search"
+
+}
